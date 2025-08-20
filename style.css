@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+  padding: 0rem;
+  margin: 0rem;
+}
+table {
+  width: 100%;
+  border: 5px solid gray;
+}
+
+table thead th {
+  background-color: cadetblue;
+  font-family: "Calibri";
+  font-size: 20px;
+}
+#tbody {
+  background-color:chocolate;
+  font-size: 10px;
+  text-align: center;
+}
